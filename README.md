@@ -2,6 +2,8 @@
 
 ECON 3916 (Data Science for Economists, Northeastern University) · ML Prediction Project · Haojin Teng
 
+**Video (3 min):** https://youtu.be/H_wFtWv2Cos
+
 **Question.** Using a US-listed firm's financial statements for the current and previous fiscal year, can we predict whether it files for Chapter 7 or Chapter 11 bankruptcy in the following year?
 
 **Stakeholder.** Credit-risk analysts at commercial banks deciding which corporate borrowers to review more closely. This is a prediction task; no result here is a causal claim.
